@@ -2,6 +2,7 @@
 
 Numbered, newest first. Each entry says whether existing projects should update.
 
+- 41. 5 Dec 2026. Fresh-eyes review 1.3: where figures come from an automatic measure (a scorer, a filter, a test), the work keeps the raw items it judged and the review reads a sample of them, passed and failed, against its verdicts, since recomputing figures from the measure's own output checks the arithmetic, not the measure; the reviewer's brief tells the reviewer to keep its own working files outside the work's folder. Existing projects: no action needed.
 - 40. 16 Nov 2026. Task board 1.12: the plan is written and revised with the most capable model available, and an AI on a lighter one tells the person before planning, since everything later rests on the plan. Existing projects: no action needed.
 - 39. 16 Nov 2026. Fresh-eyes review 1.2: an AI reviewer uses the most capable model available for that kind of work, even when the work itself was done with a lighter one. Existing projects: no action needed.
 - 38. 13 Nov 2026. README: a practice left out because it does not apply yet is recorded with what would make it apply, and is reconsidered whenever the project starts making something new, so that an early "not yet" is not carried forward unexamined. Existing projects: update; for each practice left out as not yet applicable, record what would make it apply and check whether it already does.
