@@ -29,7 +29,7 @@ Look for such improvements at two moments: when you finish a piece of work, whil
 | Practice | Status | Version |
 | --- | --- | --- |
 | [Task board](practices/task-board.md) | **Encouraged** | 1.14 (10 Dec 2026) |
-| [Style guide](practices/style-guide.md) | **Encouraged** | 1.1 (13 Nov 2026) |
+| [Style guide](practices/style-guide.md) | **Encouraged** | 1.2 (12 Dec 2026) |
 | [Risk list](practices/risk-list.md) | **Situational** | 1.1 (20 Oct 2026) |
 | [Fresh-eyes review](practices/fresh-eyes-review.md) | **Situational** | 1.3 (5 Dec 2026) |
 

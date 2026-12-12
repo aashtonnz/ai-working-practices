@@ -2,6 +2,7 @@
 
 Numbered, newest first. Each entry says whether existing projects should update.
 
+- 44. 12 Dec 2026. Style guide 1.2: lead with what matters at a glance with zero redundant information or restated defaults; on the web use shadcn/ui's accessible primitives styled with the project's roles rather than hand-rolling interactive controls unless the project picks another library; keep loads, navigation and background refreshes free of theme flashes, layout shifts and unnecessary loading screens. Existing projects: no action needed.
 - 43. 10 Dec 2026. Task board 1.14: never link billing, enable a paid service, or create or resize a paid resource without first stating the estimated recurring cost and getting the person's approval, since surprise bills break trust. Existing projects: no action needed.
 - 42. 10 Dec 2026. Task board 1.13: when a Waiting on you step names a menu, button or path in an outside tool or site, check its current documentation first rather than writing from memory, since stale labels waste the person's time. Existing projects: no action needed.
 - 41. 5 Dec 2026. Fresh-eyes review 1.3: where figures come from an automatic measure (a scorer, a filter, a test), the work keeps the raw items it judged and the review reads a sample of them, passed and failed, against its verdicts, since recomputing figures from the measure's own output checks the arithmetic, not the measure; the reviewer's brief tells the reviewer to keep its own working files outside the work's folder. Existing projects: no action needed.
